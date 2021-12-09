@@ -1,9 +1,15 @@
 [Intoduction](#Introduction)
+
 [Goals ](#Goals )
+
 [Data Preparation / Data Cleaning](#Data Preparation / Data Cleaning)
+
 [Feature Creation](#Feature Creation)
+
 [ Machine Learning Modelling](# Machine Learning Modelling)
+
 ## <b> Final Project Report on Baseball Analysis <br>
+
 * ### Introduction <br>
 
    Baseball is a game played between two teams of nine players each. The game is divided into nine innings, each divided into two halves. In the top half of the inning, the players of one team successively come to bat and attempt to score runs, while the other team plays in the field and attempts to stop the offensive team from scoring. In the bottom half, the teams swap places. The team with more runs at the end of nine innings is the winner of the game.
