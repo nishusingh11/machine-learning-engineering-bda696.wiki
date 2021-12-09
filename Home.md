@@ -1,2 +1,1 @@
-Welcome to the bda696 wiki!
-<br>Final Project Report
+<b> Final Project Report <br>
