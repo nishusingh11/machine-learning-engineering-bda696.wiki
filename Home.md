@@ -1,5 +1,5 @@
 ## <b> Final Project Report on Baseball Analysis <br>
-* ### Introduction <br>
+* ###  <br>
 * ### Goals <br>
 * ### Data Preparation / Data Cleaning<br>
 * ### Feature Creation<br>
