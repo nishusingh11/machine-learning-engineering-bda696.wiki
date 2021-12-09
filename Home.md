@@ -1,6 +1,6 @@
 [Intoduction](#Introduction)
 
-[Goals ](#Place-2)
+[Goals ](#Goals)
 
 [Data Preparation / Data Cleaning](#Data Preparation / Data Cleaning)
 
