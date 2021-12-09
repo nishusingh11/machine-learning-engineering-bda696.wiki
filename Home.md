@@ -22,7 +22,8 @@ The game is played on a diamond-shaped playing field, the four corners of the di
    Baseball is a game played between two teams of nine players each. The game is divided into nine innings, each divided into two halves. In the top half of the inning, the players of one team successively come to bat and attempt to score runs, while the other team plays in the field and attempts to stop the offensive team from scoring. In the bottom half, the teams swap places. The team with more runs at the end of nine innings is the winner of the game.
 The game is played on a diamond-shaped playing field, the four corners of the diamond being formed by home prlate, first base, second base and third base. In the middle of the infield is the pitcher's mound, where the pitcher stands to pitch the ball to the batter. The area beyond the infield, bordered by the first and third baselines, is called the outfield
 ### Place 2
-* ### Goals <br>
+
+### Goals <br>
 * ### Data Preparation / Data Cleaning<br>
 * ### Feature Creation<br>
 * ### Features Engineering<br>
