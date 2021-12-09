@@ -1,1 +1,0 @@
-![](https://www.google.com/url?sa=i&url=https%3A%2F%2Fdothaneagle.com%2Fsports%2Fhigh-school%2Fprep-baseball-ariton-downs-g-w-long-to-win-class-2a-area-3-title%2Farticle_c7081800-99a5-11eb-b320-abba3bd8ba64.html&psig=AOvVaw1mC87DUJ9xdlOqXw9JzHB1&ust=1639166230206000&source=images&cd=vfe&ved=0CAsQjRxqFwoTCIia59fA1_QCFQAAAAAdAAAAABAE)
