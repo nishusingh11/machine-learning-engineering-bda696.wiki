@@ -1,3 +1,8 @@
+[Intoduction](#Introduction)
+[Goals ](#Goals )
+[Data Preparation / Data Cleaning](#Data Preparation / Data Cleaning)
+[Feature Creation](#Feature Creation)
+[ Machine Learning Modelling](# Machine Learning Modelling)
 ## <b> Final Project Report on Baseball Analysis <br>
 * ### Introduction <br>
 
