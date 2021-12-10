@@ -1,14 +1,30 @@
-[Intoduction](#Introduction)
+
+
+## <b> Final Project Report on Baseball Analysis <br>
+
+Sections:
+
+[Intoduction](#IntroductionaboutBaseballgame)
 
 [Goals ](#Goals)
 
-[Data Preparation / Data Cleaning](#Data Preparation / Data Cleaning)
+[Data Preparation](#DataPreparation)
 
-[Feature Creation](#Feature Creation)
+[Feature Creation](#FeatureCreation)
 
-[ Machine Learning Modelling](# Machine Learning Modelling)
+[Feature Engineering](#FeatureEngineering)
 
-## <b> Final Project Report on Baseball Analysis <br>
+[Machine Learning Modelling](#MachineLearningModelling)
+
+[Model Deployment](#ModelDeployment)
+
+[Conclusion](#Conclusion)
+
+[References Used](#ReferencesUsed)
+
+[Libraries Used](#LibrariesUsed)
+
+
 
 * ### Introduction about Baseball game
 
@@ -48,6 +64,30 @@ I’ve calculated the features only for regular game type for 100 days prior rol
 <table><tr><th> Batting statistics features</th><td> BA </td><td> A_HR </td><td> HBP </td><td> HRH </td><td> ISO </td><td> SLG </td><td> OBP</td><td> TB</td><td> XBH </td><td>TOB </td></tr>
 	<tr><th>Pitching statistics features</th><td> IP</td><td> ERA</td><td> WHIP</td><td> FIP</td><td> BB9</td><td> K9</td><td> DICE</td><td> HR9</td><td> KBB</td></tr>
 </table>
+
+Where,
+
+BA = Batting Average, A_HR = At bat per home run, AtBat/HR, HBP = Hit by Pitch
+
+HRH = Home runs per Hits, ISO = Isolated power, TB = Total bases, 
+
+OBP = On-base percentage,  SLG = Slugging average,
+
+TOB = Times on bases, XBH = Extra base hits, 
+
+IP = Innings pitched, ERA = Earned run average
+WHIP = Walks and hits per inning pitched, FIP = Fielding independent pitching
+
+BB9 = Bases on balls per 9 innings pitched, K9 = Strikeouts per 9 innings pitched
+
+DICE = Defense-independent Component ERA, HR9 = Home runs per nine innings
+
+KBB = Strikeouts-to-walk ratio.
+
+
 * ### Features Engineering<br>
 * ### Machine Learning Modelling<br>
 * ### [Model Deployment](https://github.com/nishusingh11/bda696/blob/master/README.md)
+* ### Conclusion
+* ### Reference Used
+* ### Libraries Used
