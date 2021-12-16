@@ -12,7 +12,7 @@ Sections:
 
 [Feature Creation](#FeatureCreation)
 
-[Feature Engineering](#FeatureEngineering)
+[Feature Analysis](#FeatureEngineering)
 
 [Machine Learning Modelling](#MachineLearningModelling)
 
@@ -85,7 +85,39 @@ DICE = Defense-independent Component ERA, HR9 = Home runs per nine innings
 KBB = Strikeouts-to-walk ratio.
 
 
-* ### Features Engineering<br>
+* ### Features Analysis<br>
+
+As we have seen 20 statistical features are created to predict whether the home team wins or away team wins. Features were analyzed by various tools to check whether they are significant features for modeling or not. The following  tools are :
+
+ <h4>1. p-values and t-scores </h4>
+p value and t score is calculated for each feature using statsmodels.logit. The graph below shows the absolute value of each feature’s t value and p-score sorted in ascending order. 
+For significant feature, 
+
+|t-value|>=1.96, p-score<=0.05
+Insert table
+
+<h4>2. Difference with mean of response </h4>
+
+The weighted mean squared difference was computed for each feature using 15 bins.  Calculated the average value of response for the predictor in each bin and compared with the population average response.
+                              
+mean squared difference = 1/15* Σ (µ<sub>i</sub>-µ<sub>pop</sub>)**2 
+
+weighted mean squared difference =  1/n* Σ w<sub>i</sub>(µ<sub>i</sub>-µ<sub>pop</sub>)**2
+
+Bigger the mean squared difference rank, better the predictor.
+
+
+<h4>3. Random Forest feature importance </h4>      
+
+This compute the gini importance of each feature using random forest features_importance_. Feature which produced large values of this score are ranked as more important than feature which produce small values. Random forest feature importance only works for continuous features.
+
+
+<h4>4. Correlation Matrix</h4>
+
+Correlation coefficient were determine by pearson method. The features which are highly correlated, may cause problem in model building. It is good practice to discard the highly correlated features for better prediction.
+
+ coefficient varies from -1 to 1 
+
 * ### Machine Learning Modelling<br>
 * ### [Model Deployment](https://github.com/nishusingh11/bda696/blob/master/README.md)
 * ### Conclusion
