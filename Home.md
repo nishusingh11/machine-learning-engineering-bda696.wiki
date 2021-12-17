@@ -6,7 +6,7 @@ Sections:
 
 [Introduction](#Introduction)
 
-[Goals ](#Goals)
+[Goals ](#Goal)
 
 [Data Preparation](#DataPreparation)
 
