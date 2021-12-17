@@ -4,7 +4,7 @@
 ![baseball](https://user-images.githubusercontent.com/22233659/146491988-5c0ed4d4-0357-4ab4-8ffd-094773d5eaa4.jpg)
 Sections:
 
-[Intoduction](#IntroductionaboutBaseballgame)
+[Introduction](#Introduction about Baseball game)
 
 [Goals ](#Goals)
 
