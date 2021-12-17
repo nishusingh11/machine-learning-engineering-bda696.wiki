@@ -1,7 +1,6 @@
 
 
 ## <b> Final Project Report on Baseball Analysis <br>
-
 Sections:
 
 [Intoduction](#IntroductionaboutBaseballgame)
@@ -118,8 +117,37 @@ Correlation coefficient were determine by pearson method. The features which are
 
  coefficient varies from -1 to 1 
 
+
+<h4>5. Brute force varibale combinations</h4>
+
+This helps us to understand the relationship between two variables. We can create new features with these brute forced combination for better prediction of response variable. Unweighted and weighted difference mean of response were calculated for each combination. Plots are also create for in-depth analysis of the variable combination.
+
+3-D plots:
+
+
+
+
 * ### Machine Learning Modelling<br>
+
+The next step is to build model. Before modelling, data was preprocessed by dropping NA's and removing non significant columns like game_id, away_team_id and home_team_id. The split was performed using the train-test-split method. The data was divided into 80% training and 20% testing.
+
+The following classifier were used to train and test data:
+
+<h4> 1. Random Forest classifier </h4>
+
+
+<h4> 2. Decision Tree classifier </h4>
+
+<h4> 3. XGBoost classifier </h4>
+
+<h4> 4. Support Vector Machine </h4>
+
+<h4> 5. Logistic Regression </h4>
+
+
 * ### [Model Deployment](https://github.com/nishusingh11/bda696/blob/master/README.md)
 * ### Conclusion
 * ### Reference Used
+
+*  https://teaching.mrsharky.com/
 * ### Libraries Used
