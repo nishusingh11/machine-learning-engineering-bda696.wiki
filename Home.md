@@ -1,6 +1,7 @@
 
 
 ## <b> Final Project Report on Baseball Analysis <br>
+![baseball](https://user-images.githubusercontent.com/22233659/146491988-5c0ed4d4-0357-4ab4-8ffd-094773d5eaa4.jpg)
 Sections:
 
 [Intoduction](#IntroductionaboutBaseballgame)
@@ -25,23 +26,23 @@ Sections:
 
 
 
-* ### Introduction about Baseball game
+### Introduction about Baseball game
 
 Baseball is a game played between two teams of nine players each. The game is divided into nine innings, each divided into two halves. In the top half of the inning, the players of one team successively come to bat and attempt to score runs, while the other team plays in the field and attempts to stop the offensive team from scoring. In the bottom half, the teams swap places. The team with more runs at the end of nine innings is the winner of the game.
 The game is played on a diamond-shaped playing field, the four corners of the diamond being formed by home plate, first base, second base and third base. In the middle of the infield is the pitcher's mound, where the pitcher stands to pitch the ball to the batter. The area beyond the infield, bordered by the first and third baselines, is called the outfield
 
 During an inning, the pitcher of the defensive team throws the ball toward a member of the offensive team currently in batting position at home plate. The batter attempts to hit the ball with the bat to a location out of the reach of the defensive players in the field and run around the bases. If he is able to round the bases and return to home plate, he scores a run. But if the ball is caught, or can be thrown to first base before he arrives at the base, then the batter is out. A batter is also put out if he strikes out, or fails to hit the baseball three times after three good pitches. The offensive team's time at bat is over when it gets three outs.
 
-* ### About Data
+### About Data
 
 I am using baseball database provide by Professor Juliean [baseball.sql](https://teaching.mrsharky.com/sdsu_fall_2020_lecture03.html#/10/1)
 For baseball Analysis, statistics plays an important role which makes comparisons between players on field performance easy, and these combined statistics can also evaluate each teams overall performance for a given day. I used this database to derive meaningful insights into player and team performance. 
 The database consists of around 30 tables which contains pitching, hitting and fielding statistics.
 Table used: I have used team_pitching_counts, pitcher_counts, team_batting_counts, team_results, boxscore, team, game tables.
 
-* ### Goal
+### Goal
 Our goal is to make a prior forecast of win-loss results in games. Since we are only considerate in win-loss results, this becomes a binary classification.
-* ### Data Preparation <br>
+### Data Preparation <br>
 Above tables were used to compute baseball statistics to generate the final features table. For each statistics, I have computed the ratio, difference and percentage difference between features statistics for the home team and away team, with the home team as our baseline. 
 
 Feature<sub>Ratio</sub> = Feature <sub> Home</sub> / Feature <sub>Away</sub>
@@ -56,7 +57,7 @@ Raw differences for models require scaling, I have used percentage differences f
 
 
 
-* ### Feature Creation<br>
+### Feature Creation<br>
 
 I’ve calculated the features only for regular game type for 100 days prior rolling average. Following are the features:
 
@@ -84,18 +85,19 @@ DICE = Defense-independent Component ERA, HR9 = Home runs per nine innings
 KBB = Strikeouts-to-walk ratio.
 
 
-* ### Features Analysis<br>
+### Features Analysis<br>
 
 As we have seen 20 statistical features are created to predict whether the home team wins or away team wins. Features were analyzed by various tools to check whether they are significant features for modeling or not. The following  tools are :
 
- <h4>1. p-values and t-scores </h4>
+* p-values and t-scores
+
 p value and t score is calculated for each feature using statsmodels.logit. The graph below shows the absolute value of each feature’s t value and p-score sorted in ascending order. 
 For significant feature, 
 
 |t-value|>=1.96, p-score<=0.05
 Insert table
 
-<h4>2. Difference with mean of response </h4>
+* Difference with mean of response
 
 The weighted mean squared difference was computed for each feature using 15 bins.  Calculated the average value of response for the predictor in each bin and compared with the population average response.
                               
@@ -106,19 +108,19 @@ weighted mean squared difference =  1/n* Σ w<sub>i</sub>(µ<sub>i</sub>-µ<sub>
 Bigger the mean squared difference rank, better the predictor.
 
 
-<h4>3. Random Forest feature importance </h4>      
+* Random Forest feature importance   
 
 This compute the gini importance of each feature using random forest features_importance_. Feature which produced large values of this score are ranked as more important than feature which produce small values. Random forest feature importance only works for continuous features.
 
 
-<h4>4. Correlation Matrix</h4>
+* Correlation Matrix
 
 Correlation coefficient were determine by pearson method. The features which are highly correlated, may cause problem in model building. It is good practice to discard the highly correlated features for better prediction.
 
  coefficient varies from -1 to 1 
 
 
-<h4>5. Brute force varibale combinations</h4>
+* Brute force variable combinations
 
 This helps us to understand the relationship between two variables. We can create new features with these brute forced combination for better prediction of response variable. Unweighted and weighted difference mean of response were calculated for each combination. Plots are also create for in-depth analysis of the variable combination.
 
@@ -127,30 +129,36 @@ This helps us to understand the relationship between two variables. We can creat
 
 
 
-* ### Machine Learning Modelling<br>
+### Machine Learning Modelling<br>
 
 The next step is to build model. Before modelling, data was preprocessed by dropping NA's and removing non significant columns like game_id, away_team_id and home_team_id. The split was performed using the train-test-split method. The data was divided into 80% training and 20% testing.
 
 The following classifier were used to train and test data:
 
-<h4> 1. Random Forest classifier </h4>
+* Random Forest classifier
+
+* Decision Tree classifier
+
+* XGBoost classifier
+
+* Support Vector Machine
+
+* Logistic Regression
 
 
-<h4> 2. Decision Tree classifier </h4>
+### [Model Deployment](https://github.com/nishusingh11/bda696/blob/master/README.md)
+### Conclusion
+### Reference Used
 
-<h4> 3. XGBoost classifier </h4>
+* https://teaching.mrsharky.com/
 
-<h4> 4. Support Vector Machine </h4>
+* https://en.wikipedia.org/wiki/Baseball
 
-<h4> 5. Logistic Regression </h4>
+* https://fisher.wharton.upenn.edu/wp-content/uploads/2020/09/Thesis_Andrew-Cui.pdf
 
+* https://machinelearningmastery.com/calculate-feature-importance-with-python/
 
-* ### [Model Deployment](https://github.com/nishusingh11/bda696/blob/master/README.md)
-* ### Conclusion
-* ### Reference Used
-
-*  https://teaching.mrsharky.com/
-* ### Libraries Used
+### Libraries Used
 
 * [numpy](https://numpy.org/)
 * [pandas](https://pandas.pydata.org/)
