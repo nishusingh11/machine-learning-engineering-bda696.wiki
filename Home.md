@@ -34,7 +34,7 @@ During an inning, the pitcher of the defensive team throws the ball toward a mem
 
 * ### About Data
 
-I am using baseball database provide by Professor Juliean [baseball.sql](#https://teaching.mrsharky.com/sdsu_fall_2020_lecture03.html#/10/1)
+I am using baseball database provide by Professor Juliean [baseball.sql](https://teaching.mrsharky.com/sdsu_fall_2020_lecture03.html#/10/1)
 For baseball Analysis, statistics plays an important role which makes comparisons between players on field performance easy, and these combined statistics can also evaluate each teams overall performance for a given day. I used this database to derive meaningful insights into player and team performance. 
 The database consists of around 30 tables which contains pitching, hitting and fielding statistics.
 Table used: I have used team_pitching_counts, pitcher_counts, team_batting_counts, team_results, boxscore, team, game tables.
@@ -151,3 +151,10 @@ The following classifier were used to train and test data:
 
 *  https://teaching.mrsharky.com/
 * ### Libraries Used
+
+* [numpy](https://numpy.org/)
+* [pandas](https://pandas.pydata.org/)
+* [sklearn](https://scikit-learn.org/stable/)
+* [plotly](https://plotly.com/)
+* [scipy](https://scipy.org/)
+* [statsmodel.api](https://www.statsmodels.org/stable/index.html)
