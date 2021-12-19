@@ -273,7 +273,7 @@ Last phase of this project is to wrap the final assignment in a docker container
 * Install [Mariadb](https://www.digitalocean.com/community/tutorials/how-to-install-mariadb-on-ubuntu-20-04) or [Mysql](https://dev.mysql.com/doc/mysql-installation-excerpt/5.7/en/) 
 * Install Docker Engine and Docker Compose
 * Download the database file from [here](https://teaching.mrsharky.com/sdsu_fall_2020_lecture03.html#/10/1)
-* Clone the github repository git@github.com:nishusingh11/bda696.git
+* Clone the github repository "git@github.com:nishusingh11/bda696.git".
 * Go to the project directory and run the  [docker-compose up](https://docs.docker.com/engine/reference/commandline/cli/) command to build and run the docker.
 * The results and generated plots are stored in plot directory .
 
