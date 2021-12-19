@@ -1,11 +1,14 @@
 ### MSD table
 
-![table1](https://user-images.githubusercontent.com/22233659/146663793-a509d1a4-2fa9-4be6-8bb4-081b7694f1e3.png)
+<img src="https://user-images.githubusercontent.com/22233659/146663793-a509d1a4-2fa9-4be6-8bb4-081b7694f1e3.png" width="700" height="800">
+
+
 
 
 ### T and p score table
 
-![t2](https://user-images.githubusercontent.com/22233659/146663795-f803048d-b943-4444-8c3b-2458f2e3f5fb.png)
+<img src="https://user-images.githubusercontent.com/22233659/146663795-f803048d-b943-4444-8c3b-2458f2e3f5fb.png" width="700" height="800">
+
 
 ###  Random Forest variable importance
 
