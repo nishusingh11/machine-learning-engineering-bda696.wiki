@@ -295,6 +295,8 @@ The objective was to use a baseball dataset and train machine learning  model to
 
 * https://machinelearningmastery.com/calculate-feature-importance-with-python/
 
+* https://digitalcommons.calpoly.edu/cgi/viewcontent.cgi?article=1310&context=cpesp
+
 ---
 
 ### Libraries Used
@@ -305,3 +307,5 @@ The objective was to use a baseball dataset and train machine learning  model to
 * [plotly](https://plotly.com/)
 * [scipy](https://scipy.org/)
 * [statsmodel.api](https://www.statsmodels.org/stable/index.html)
+
+
