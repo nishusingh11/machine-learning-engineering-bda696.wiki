@@ -59,7 +59,7 @@ Raw differences for models require scaling, I have used percentage differences f
 
 ---
 
-### Feature Creation<br>
+### [Feature Creation](https://en.wikipedia.org/wiki/Baseball_statistics)<br>
 
 Several features were computed for regular game type and roll it for 100 days. I've tried for 100, 200 and 300 rolling days, but no such significant changes were found in result so proceeded with only 100 rolling days.  More than 40 statistical features were used to create below features: 
 
@@ -104,7 +104,7 @@ Determining the distribution of several features as % difference between home an
 <img src="https://user-images.githubusercontent.com/22233659/146666982-cac77ef1-a1a4-4e1d-ba53-8ba5c2cc9d23.png" width="500" height="300">
 
 
-* <b>[p-values and t-scores](https://teaching.mrsharky.com/) </b>
+* <b>[p-values and t-scores](https://teaching.mrsharky.com/sdsu_fall_2020_lecture06.html#/5) </b>
 
 p value and t score is calculated for each feature using statsmodels.logit. The graph below shows the absolute value of each feature’s t value and p-score sorted in ascending order. 
 For significant feature, 
@@ -124,7 +124,7 @@ Scatter plots were also created
 <img src="https://user-images.githubusercontent.com/22233659/146667297-e097ab0a-edcf-4311-b729-94edcc730143.png" width="800" height="300">
 
 
-* <b>Difference with mean of response</b>
+* <b>[Difference with mean of response](https://teaching.mrsharky.com/sdsu_fall_2020_lecture06.html#/6)</b>
 
 The weighted mean squared difference was computed for each feature using 15 bins.  Calculated the average value of response for the predictor in each bin and compared with the population average response.
                               
@@ -147,14 +147,14 @@ Difference with mean of response plots:
 <img src="https://user-images.githubusercontent.com/22233659/146658056-e0f53fe7-c066-4b30-a2dd-e0b942107e7d.png" width="800" height="300">
 
 
-* <b>Random Forest feature importance</b>   
+* <b>[Random Forest feature importance](https://scikit-learn.org/stable/auto_examples/ensemble/plot_forest_importances.html)</b>   
 
 This compute the gini importance of each feature using random forest features_importance_. Feature which produced large values of this score are ranked as more important than feature which produce small values. Random forest feature importance only works for continuous features.
 
 <img src="https://user-images.githubusercontent.com/22233659/146656419-9b720bb6-f622-47fe-b9c7-7fc7893dd4fc.png" width="800" height="250">
 
 
-* <b>Correlation Matrix</b>
+* <b>[Correlation Matrix](https://teaching.mrsharky.com/sdsu_fall_2020_lecture07.html#/4/0/10)</b>
 
 Correlation coefficient were determine by pearson method. The features which are highly correlated, may cause problem in model building. It is good practice to discard the highly correlated features for better prediction.
 
@@ -165,7 +165,7 @@ Correlation coefficient were determine by pearson method. The features which are
 
 We can see, OPS_per, TB_per and BB9_per are highly correlated features, so we can remove these features from prediction.
 
-* <b>Brute force variable combinations</b>
+* <b>[Brute force variable combinations](https://teaching.mrsharky.com/sdsu_fall_2020_lecture07.html#/13/2)</b>
 
 This helps us to understand the relationship between two variables. We can create new features with these brute forced combination for better prediction of response variable. Unweighted and weighted difference mean of response were calculated for each combination. Plots are also create for in-depth analysis of the variable combination. Total 420 plots were created, which are sorted according to weighted values. Best three combination's 3-D plot are displayed below:
 
@@ -184,7 +184,7 @@ The next step is to build model. Before modelling, data was pre-processed by rep
 
 The following classifier were used to train and test data:
 
-* <b>Random Forest classifier </b>
+* <b>[Random Forest classifier](https://scikit-learn.org/stable/modules/generated/sklearn.ensemble.RandomForestClassifier.html) </b>
 
 The accuracy of random forest classifier was : 56.47%
 
@@ -193,7 +193,7 @@ The accuracy of random forest classifier was : 56.47%
 <img src="https://user-images.githubusercontent.com/22233659/146657172-d879c8c9-2308-4574-bf1b-2c1fc70c7af4.png" width="500" height="200">
 
 
-* <b>Decision Tree classifier</b>
+* <b>[Decision Tree classifier](https://scikit-learn.org/stable/modules/generated/sklearn.tree.DecisionTreeClassifier.html)</b>
 
 The accuracy of decision tree classifier was : 55.18%
 
@@ -202,7 +202,7 @@ The accuracy of decision tree classifier was : 55.18%
 <img src="https://user-images.githubusercontent.com/22233659/146657146-abaed7df-1c21-4761-a5a4-0c517023deaa.png" width="500" height="200">
 
 
-* XGBoost classifier
+* <b>[XGBoost classifier](https://towardsdatascience.com/a-beginners-guide-to-xgboost-87f5d4c30ed7)</b>
 
 The accuracy of XGBoost classifier was : 56.00%
 
@@ -212,7 +212,7 @@ The accuracy of XGBoost classifier was : 56.00%
 
 
 
-* <b>Logistic Regression</b>
+* <b>[Logistic Regression](https://scikit-learn.org/stable/modules/generated/sklearn.linear_model.LogisticRegression.html)</b>
 
 The accuracy of logistic regression classifier was : 55.91%
 
@@ -221,7 +221,7 @@ The accuracy of logistic regression classifier was : 55.91%
 <img src="https://user-images.githubusercontent.com/22233659/146657160-884b7f8d-1d69-4d84-87ae-688bcafd5894.png" width="500" height="200">
 
 
-* <b>LDA Calssifier</b>
+* <b>[LDA Calssifier](https://scikit-learn.org/stable/modules/lda_qda.html)</b>
 
 The accuracy of LDA classifier was : 55.41%
 
@@ -232,7 +232,7 @@ The accuracy of LDA classifier was : 55.41%
 All the models performimg similar in terms of accuracy.
 
 
- <b>Receiver Operating Characteristics Analysis </b>
+ <b>[Receiver Operating Characteristics Analysis](https://teaching.mrsharky.com/sdsu_fall_2020_lecture09.html#/7) </b>
 
 Models performance are also evaluated by ROC curve.
 
@@ -250,7 +250,7 @@ Models performance are also evaluated by ROC curve.
 
 <b>Removing non significant features and compare the model accuracy</b>
 
-According to features analysis tools some features performed better than others. Its better to remove non significant features based on the above tools , then compare the model performance.
+According to features analysis tools some features performed better than others. Its better to remove those features which are not significant for modelling.
 
 models accuracy before removing  non significant features:
 
@@ -270,11 +270,11 @@ No improvement observed after removing some features.
 
 Last phase of this project is to wrap the final assignment in a docker container. Two containers were created to run this project. Follow below steps to run:
 
-* Install Mariadb or Mysql 
+* Install [Mariadb](https://www.digitalocean.com/community/tutorials/how-to-install-mariadb-on-ubuntu-20-04) or [Mysql](https://dev.mysql.com/doc/mysql-installation-excerpt/5.7/en/) 
 * Install Docker Engine and Docker Compose
-* Download the database file from here
+* Download the database file from [here](https://teaching.mrsharky.com/sdsu_fall_2020_lecture03.html#/10/1)
 * Clone the github repository git@github.com:nishusingh11/bda696.git
-* Go to the project directory and run the  docker-compose up command to build and run the docker.
+* Go to the project directory and run the  [docker-compose up](https://docs.docker.com/engine/reference/commandline/cli/) command to build and run the docker.
 * The results and generated plots are stored in plot directory .
 
 ---
