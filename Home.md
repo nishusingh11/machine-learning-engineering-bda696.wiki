@@ -262,7 +262,7 @@ Model Accuracy after removing non significant features:
 
 <img src="https://user-images.githubusercontent.com/22233659/146661156-0bdaaa13-ceda-432d-99d7-ffee3d034197.png" width="300" height="150"> 
 
-No improvement observed after removing some features.
+Slight change in accuracy has observed after removing some features.
 
 ---
 
