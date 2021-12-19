@@ -88,7 +88,23 @@ Where,
 
 As we have seen 21 statistical features were created to predict whether the home team wins or away team wins. Features were analyzed by various tools to check whether they are significant features for modeling or not. The following  tools are :
 
-* <b>p-values and t-scores </b>
+* <b>Exploratory Data Analysis </b>
+
+Different kind of plots are created to understand of how the predictor interact with response variable and determine the relationship between two predictors.
+
+Here, distribution were created which are good for statistical analysis. 
+Determining the distribution of several features as % difference between home and away, we look for the features that most appear normally distributed.
+
+<img src="https://user-images.githubusercontent.com/22233659/146666975-83390f68-189e-4c01-a062-c0ccf669f9b6.png" width="500" height="300">
+
+
+<img src="https://user-images.githubusercontent.com/22233659/146666978-efdc6f9f-b617-41fd-9c35-5e0ee86af853.png" width="500" height="300">
+
+
+<img src="https://user-images.githubusercontent.com/22233659/146666982-cac77ef1-a1a4-4e1d-ba53-8ba5c2cc9d23.png" width="500" height="300">
+
+
+* <b>[p-values and t-scores](https://teaching.mrsharky.com/) </b>
 
 p value and t score is calculated for each feature using statsmodels.logit. The graph below shows the absolute value of each feature’s t value and p-score sorted in ascending order. 
 For significant feature, 
@@ -98,6 +114,14 @@ For significant feature,
 <img src="https://user-images.githubusercontent.com/22233659/146656158-fe0cbaca-87dd-4c36-8c28-4ae78b538f6e.png" width="800" height="250">
 
 <img src="https://user-images.githubusercontent.com/22233659/146655933-c062f9ec-887f-4b08-8e06-d54c8eee2a7c.png" width="800" height="250">
+
+Scatter plots were also created 
+
+<img src="https://user-images.githubusercontent.com/22233659/146667292-5fc8aefb-ba3c-46d1-b2dc-d37cac97726c.png" width="800" height="300">
+
+<img src="https://user-images.githubusercontent.com/22233659/146667296-285c3951-a20d-4269-a42a-e62e5da4a2d2.png" width="800" height="300">
+
+<img src="https://user-images.githubusercontent.com/22233659/146667297-e097ab0a-edcf-4311-b729-94edcc730143.png" width="800" height="300">
 
 
 * <b>Difference with mean of response</b>
